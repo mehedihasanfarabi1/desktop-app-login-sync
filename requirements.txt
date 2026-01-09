@@ -1,0 +1,8 @@
+PySide6
+requests
+werkzeug
+schedule
+pyinstaller
+pyyaml
+psycopg2
+passlib
