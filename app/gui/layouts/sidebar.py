@@ -123,14 +123,15 @@ class Sidebar(QWidget):
         return btn
         
     def on_menu_button_click(self, button):
-        # Deactivate all buttons
         for btn in self.menu_buttons:
             btn.setProperty("active", False)
+            btn.style().unpolish(btn)
             btn.style().polish(btn)
-            
-        # Activate clicked button
+            btn.update()
+
         button.setProperty("active", True)
+        button.style().unpolish(button)
         button.style().polish(button)
-        
-        # Emit signal with menu text
+        button.update()
+
         self.menu_clicked.emit(button.text())

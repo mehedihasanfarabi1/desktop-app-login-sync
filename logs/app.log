@@ -1,0 +1,426 @@
+2026-01-10 10:54:19,282 [INFO] __main__: Starting application initialization...
+2026-01-10 10:54:19,282 [INFO] app.startup: ==================================================
+2026-01-10 10:54:19,283 [INFO] app.startup: APPLICATION STARTUP INITIALIZATION
+2026-01-10 10:54:19,283 [INFO] app.startup: ==================================================
+2026-01-10 10:54:19,283 [INFO] app.startup: Step 1: Initializing database tables...
+2026-01-10 10:54:19,483 [INFO] app.db.postgrey_handler: All tables initialized successfully
+2026-01-10 10:54:19,483 [INFO] app.startup: OK Database tables initialized
+2026-01-10 10:54:19,484 [INFO] app.startup: Step 2: Checking local users...
+2026-01-10 10:54:19,497 [INFO] app.startup: OK Local users found
+2026-01-10 10:54:19,497 [INFO] app.startup: Step 3: Checking server availability...
+2026-01-10 10:54:21,567 [INFO] app.startup: FAIL Server is not available
+2026-01-10 10:54:21,567 [INFO] app.startup: ==================================================
+2026-01-10 10:54:21,567 [INFO] app.startup: APPLICATION INITIALIZATION COMPLETED
+2026-01-10 10:54:21,568 [INFO] app.startup: ==================================================
+2026-01-10 10:54:21,579 [INFO] __main__: Creating login window...
+2026-01-10 10:54:21,584 [INFO] app.gui.login_window: Setting up login UI...
+2026-01-10 10:54:25,514 [INFO] __main__: Login window created successfully
+2026-01-10 10:54:28,523 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 10:54:32,523 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 10:54:35,060 [INFO] app.db.postgrey_handler: All tables initialized successfully
+2026-01-10 10:54:35,060 [INFO] app.auth.login_manager: Database initialized successfully
+2026-01-10 10:54:35,864 [INFO] app.auth.login_manager: Local login successful for legenditsolution@gmail.com
+2026-01-10 10:54:37,894 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 10:54:39,950 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 10:54:42,512 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 10:54:42,514 [INFO] app.sync.sync_manager: Auto-sync stopped
+2026-01-10 11:00:29,298 [INFO] __main__: Starting application initialization...
+2026-01-10 11:00:29,298 [INFO] app.startup: ==================================================
+2026-01-10 11:00:29,299 [INFO] app.startup: APPLICATION STARTUP INITIALIZATION
+2026-01-10 11:00:29,299 [INFO] app.startup: ==================================================
+2026-01-10 11:00:29,299 [INFO] app.startup: Step 1: Initializing database tables...
+2026-01-10 11:00:29,352 [INFO] app.db.postgrey_handler: All tables initialized successfully
+2026-01-10 11:00:29,352 [INFO] app.startup: OK Database tables initialized
+2026-01-10 11:00:29,352 [INFO] app.startup: Step 2: Checking local users...
+2026-01-10 11:00:29,357 [INFO] app.startup: OK Local users found
+2026-01-10 11:00:29,357 [INFO] app.startup: Step 3: Checking server availability...
+2026-01-10 11:00:31,382 [INFO] app.startup: FAIL Server is not available
+2026-01-10 11:00:31,382 [INFO] app.startup: ==================================================
+2026-01-10 11:00:31,382 [INFO] app.startup: APPLICATION INITIALIZATION COMPLETED
+2026-01-10 11:00:31,383 [INFO] app.startup: ==================================================
+2026-01-10 11:00:31,394 [INFO] __main__: Creating login window...
+2026-01-10 11:00:31,423 [INFO] app.gui.login_window: Setting up login UI...
+2026-01-10 11:00:31,956 [INFO] __main__: Login window created successfully
+2026-01-10 11:00:34,983 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 11:00:38,967 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 11:00:39,636 [INFO] app.db.postgrey_handler: All tables initialized successfully
+2026-01-10 11:00:39,637 [INFO] app.auth.login_manager: Database initialized successfully
+2026-01-10 11:00:40,413 [INFO] app.auth.login_manager: Local login successful for legenditsolution@gmail.com
+2026-01-10 11:00:42,434 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 11:00:44,468 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 11:00:45,038 [INFO] app.sync.sync_manager: Auto-sync stopped
+2026-01-10 11:09:33,084 [INFO] __main__: Starting application initialization...
+2026-01-10 11:09:33,085 [INFO] app.startup: ==================================================
+2026-01-10 11:09:33,085 [INFO] app.startup: APPLICATION STARTUP INITIALIZATION
+2026-01-10 11:09:33,086 [INFO] app.startup: ==================================================
+2026-01-10 11:09:33,086 [INFO] app.startup: Step 1: Initializing database tables...
+2026-01-10 11:09:33,146 [INFO] app.db.postgrey_handler: All tables initialized successfully
+2026-01-10 11:09:33,147 [INFO] app.startup: OK Database tables initialized
+2026-01-10 11:09:33,147 [INFO] app.startup: Step 2: Checking local users...
+2026-01-10 11:09:33,151 [INFO] app.startup: OK Local users found
+2026-01-10 11:09:33,151 [INFO] app.startup: Step 3: Checking server availability...
+2026-01-10 11:09:35,196 [INFO] app.startup: FAIL Server is not available
+2026-01-10 11:09:35,197 [INFO] app.startup: ==================================================
+2026-01-10 11:09:35,198 [INFO] app.startup: APPLICATION INITIALIZATION COMPLETED
+2026-01-10 11:09:35,199 [INFO] app.startup: ==================================================
+2026-01-10 11:09:35,222 [INFO] __main__: Creating login window...
+2026-01-10 11:09:35,225 [INFO] app.gui.login_window: Setting up login UI...
+2026-01-10 11:09:35,845 [INFO] __main__: Login window created successfully
+2026-01-10 11:09:38,856 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 11:09:42,873 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 11:09:43,726 [INFO] app.db.postgrey_handler: All tables initialized successfully
+2026-01-10 11:09:43,726 [INFO] app.auth.login_manager: Database initialized successfully
+2026-01-10 11:09:44,474 [INFO] app.auth.login_manager: Local login successful for legenditsolution@gmail.com
+2026-01-10 11:09:46,508 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 11:09:48,542 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 11:09:49,129 [INFO] app.sync.sync_manager: Auto-sync stopped
+2026-01-10 11:11:04,944 [INFO] __main__: Starting application initialization...
+2026-01-10 11:11:04,946 [INFO] app.startup: ==================================================
+2026-01-10 11:11:04,946 [INFO] app.startup: APPLICATION STARTUP INITIALIZATION
+2026-01-10 11:11:04,946 [INFO] app.startup: ==================================================
+2026-01-10 11:11:04,946 [INFO] app.startup: Step 1: Initializing database tables...
+2026-01-10 11:11:05,004 [INFO] app.db.postgrey_handler: All tables initialized successfully
+2026-01-10 11:11:05,004 [INFO] app.startup: OK Database tables initialized
+2026-01-10 11:11:05,004 [INFO] app.startup: Step 2: Checking local users...
+2026-01-10 11:11:05,008 [INFO] app.startup: OK Local users found
+2026-01-10 11:11:05,009 [INFO] app.startup: Step 3: Checking server availability...
+2026-01-10 11:11:07,048 [INFO] app.startup: FAIL Server is not available
+2026-01-10 11:11:07,049 [INFO] app.startup: ==================================================
+2026-01-10 11:11:07,050 [INFO] app.startup: APPLICATION INITIALIZATION COMPLETED
+2026-01-10 11:11:07,050 [INFO] app.startup: ==================================================
+2026-01-10 11:11:07,065 [INFO] __main__: Creating login window...
+2026-01-10 11:11:07,069 [INFO] app.gui.login_window: Setting up login UI...
+2026-01-10 11:11:07,515 [INFO] __main__: Login window created successfully
+2026-01-10 11:11:10,525 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 11:11:14,528 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 11:11:19,546 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 11:11:19,720 [INFO] app.db.postgrey_handler: All tables initialized successfully
+2026-01-10 11:11:19,721 [INFO] app.auth.login_manager: Database initialized successfully
+2026-01-10 11:11:20,481 [INFO] app.auth.login_manager: Local login successful for legenditsolution@gmail.com
+2026-01-10 11:11:22,527 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 11:11:24,562 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 11:11:25,133 [INFO] app.sync.sync_manager: Auto-sync stopped
+2026-01-10 11:11:55,330 [INFO] __main__: Starting application initialization...
+2026-01-10 11:11:55,331 [INFO] app.startup: ==================================================
+2026-01-10 11:11:55,331 [INFO] app.startup: APPLICATION STARTUP INITIALIZATION
+2026-01-10 11:11:55,331 [INFO] app.startup: ==================================================
+2026-01-10 11:11:55,332 [INFO] app.startup: Step 1: Initializing database tables...
+2026-01-10 11:11:55,515 [INFO] app.db.postgrey_handler: All tables initialized successfully
+2026-01-10 11:11:55,515 [INFO] app.startup: OK Database tables initialized
+2026-01-10 11:11:55,515 [INFO] app.startup: Step 2: Checking local users...
+2026-01-10 11:11:55,520 [INFO] app.startup: OK Local users found
+2026-01-10 11:11:55,520 [INFO] app.startup: Step 3: Checking server availability...
+2026-01-10 11:11:57,550 [INFO] app.startup: FAIL Server is not available
+2026-01-10 11:11:57,550 [INFO] app.startup: ==================================================
+2026-01-10 11:11:57,551 [INFO] app.startup: APPLICATION INITIALIZATION COMPLETED
+2026-01-10 11:11:57,551 [INFO] app.startup: ==================================================
+2026-01-10 11:11:57,557 [INFO] __main__: Creating login window...
+2026-01-10 11:11:57,560 [INFO] app.gui.login_window: Setting up login UI...
+2026-01-10 11:11:58,039 [INFO] __main__: Login window created successfully
+2026-01-10 11:12:01,061 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 11:12:01,872 [INFO] app.db.postgrey_handler: All tables initialized successfully
+2026-01-10 11:12:01,873 [INFO] app.auth.login_manager: Database initialized successfully
+2026-01-10 11:12:02,618 [INFO] app.auth.login_manager: Local login successful for legenditsolution@gmail.com
+2026-01-10 11:12:04,633 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 11:12:06,668 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 11:12:07,202 [INFO] app.sync.sync_manager: Auto-sync stopped
+2026-01-10 11:16:39,305 [INFO] __main__: Starting application initialization...
+2026-01-10 11:16:39,306 [INFO] app.startup: ==================================================
+2026-01-10 11:16:39,307 [INFO] app.startup: APPLICATION STARTUP INITIALIZATION
+2026-01-10 11:16:39,308 [INFO] app.startup: ==================================================
+2026-01-10 11:16:39,309 [INFO] app.startup: Step 1: Initializing database tables...
+2026-01-10 11:16:39,407 [INFO] app.db.postgrey_handler: All tables initialized successfully
+2026-01-10 11:16:39,407 [INFO] app.startup: OK Database tables initialized
+2026-01-10 11:16:39,407 [INFO] app.startup: Step 2: Checking local users...
+2026-01-10 11:16:39,410 [INFO] app.startup: OK Local users found
+2026-01-10 11:16:39,410 [INFO] app.startup: Step 3: Checking server availability...
+2026-01-10 11:16:41,437 [INFO] app.startup: FAIL Server is not available
+2026-01-10 11:16:41,438 [INFO] app.startup: ==================================================
+2026-01-10 11:16:41,438 [INFO] app.startup: APPLICATION INITIALIZATION COMPLETED
+2026-01-10 11:16:41,439 [INFO] app.startup: ==================================================
+2026-01-10 11:16:41,467 [INFO] __main__: Creating login window...
+2026-01-10 11:16:41,473 [INFO] app.gui.login_window: Setting up login UI...
+2026-01-10 11:16:42,045 [INFO] __main__: Login window created successfully
+2026-01-10 11:16:45,090 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 11:16:49,075 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 11:16:49,239 [INFO] app.db.postgrey_handler: All tables initialized successfully
+2026-01-10 11:16:49,239 [INFO] app.auth.login_manager: Database initialized successfully
+2026-01-10 11:16:49,971 [INFO] app.auth.login_manager: Local login successful for legenditsolution@gmail.com
+2026-01-10 11:16:52,009 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 11:16:54,067 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 11:16:54,606 [INFO] app.sync.sync_manager: Auto-sync stopped
+2026-01-10 11:17:22,419 [INFO] __main__: Starting application initialization...
+2026-01-10 11:17:22,419 [INFO] app.startup: ==================================================
+2026-01-10 11:17:22,420 [INFO] app.startup: APPLICATION STARTUP INITIALIZATION
+2026-01-10 11:17:22,420 [INFO] app.startup: ==================================================
+2026-01-10 11:17:22,420 [INFO] app.startup: Step 1: Initializing database tables...
+2026-01-10 11:17:22,478 [INFO] app.db.postgrey_handler: All tables initialized successfully
+2026-01-10 11:17:22,478 [INFO] app.startup: OK Database tables initialized
+2026-01-10 11:17:22,478 [INFO] app.startup: Step 2: Checking local users...
+2026-01-10 11:17:22,481 [INFO] app.startup: OK Local users found
+2026-01-10 11:17:22,481 [INFO] app.startup: Step 3: Checking server availability...
+2026-01-10 11:17:24,542 [INFO] app.startup: FAIL Server is not available
+2026-01-10 11:17:24,542 [INFO] app.startup: ==================================================
+2026-01-10 11:17:24,542 [INFO] app.startup: APPLICATION INITIALIZATION COMPLETED
+2026-01-10 11:17:24,543 [INFO] app.startup: ==================================================
+2026-01-10 11:17:24,549 [INFO] __main__: Creating login window...
+2026-01-10 11:17:24,552 [INFO] app.gui.login_window: Setting up login UI...
+2026-01-10 11:17:25,006 [INFO] __main__: Login window created successfully
+2026-01-10 11:17:28,014 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 11:17:32,045 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 11:17:37,044 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 11:17:38,185 [INFO] app.db.postgrey_handler: All tables initialized successfully
+2026-01-10 11:17:38,185 [INFO] app.auth.login_manager: Database initialized successfully
+2026-01-10 11:17:38,910 [INFO] app.auth.login_manager: Local login successful for legenditsolution@gmail.com
+2026-01-10 11:17:40,937 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 11:17:42,997 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 11:17:43,537 [INFO] app.sync.sync_manager: Auto-sync stopped
+2026-01-10 11:21:04,125 [INFO] __main__: Starting application initialization...
+2026-01-10 11:21:04,125 [INFO] app.startup: ==================================================
+2026-01-10 11:21:04,125 [INFO] app.startup: APPLICATION STARTUP INITIALIZATION
+2026-01-10 11:21:04,125 [INFO] app.startup: ==================================================
+2026-01-10 11:21:04,126 [INFO] app.startup: Step 1: Initializing database tables...
+2026-01-10 11:21:04,178 [INFO] app.db.postgrey_handler: All tables initialized successfully
+2026-01-10 11:21:04,178 [INFO] app.startup: OK Database tables initialized
+2026-01-10 11:21:04,178 [INFO] app.startup: Step 2: Checking local users...
+2026-01-10 11:21:04,182 [INFO] app.startup: OK Local users found
+2026-01-10 11:21:04,182 [INFO] app.startup: Step 3: Checking server availability...
+2026-01-10 11:21:06,234 [INFO] app.startup: FAIL Server is not available
+2026-01-10 11:21:06,235 [INFO] app.startup: ==================================================
+2026-01-10 11:21:06,236 [INFO] app.startup: APPLICATION INITIALIZATION COMPLETED
+2026-01-10 11:21:06,236 [INFO] app.startup: ==================================================
+2026-01-10 11:21:06,258 [INFO] __main__: Creating login window...
+2026-01-10 11:21:06,260 [INFO] app.gui.login_window: Setting up login UI...
+2026-01-10 11:21:06,660 [INFO] __main__: Login window created successfully
+2026-01-10 11:21:09,687 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 11:21:13,677 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 11:21:13,893 [INFO] app.db.postgrey_handler: All tables initialized successfully
+2026-01-10 11:21:13,894 [INFO] app.auth.login_manager: Database initialized successfully
+2026-01-10 11:21:14,668 [INFO] app.auth.login_manager: Local login successful for legenditsolution@gmail.com
+2026-01-10 11:21:16,711 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 11:21:18,761 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 11:21:23,693 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 11:21:28,678 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 11:21:33,689 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 11:21:38,699 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 11:21:43,700 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 11:21:48,692 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 11:21:53,681 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 11:21:58,708 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 11:22:03,678 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 11:22:08,728 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 11:22:13,709 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 11:22:18,699 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 11:22:23,706 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 11:22:28,692 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 11:22:33,706 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 11:22:38,690 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 11:22:43,711 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 11:22:48,707 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 11:22:53,693 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 11:22:58,683 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 11:22:58,753 [INFO] app.sync.sync_manager: Auto-sync stopped
+2026-01-10 11:23:06,534 [INFO] __main__: Starting application initialization...
+2026-01-10 11:23:06,534 [INFO] app.startup: ==================================================
+2026-01-10 11:23:06,534 [INFO] app.startup: APPLICATION STARTUP INITIALIZATION
+2026-01-10 11:23:06,534 [INFO] app.startup: ==================================================
+2026-01-10 11:23:06,535 [INFO] app.startup: Step 1: Initializing database tables...
+2026-01-10 11:23:06,578 [INFO] app.db.postgrey_handler: All tables initialized successfully
+2026-01-10 11:23:06,579 [INFO] app.startup: OK Database tables initialized
+2026-01-10 11:23:06,579 [INFO] app.startup: Step 2: Checking local users...
+2026-01-10 11:23:06,582 [INFO] app.startup: OK Local users found
+2026-01-10 11:23:06,582 [INFO] app.startup: Step 3: Checking server availability...
+2026-01-10 11:23:08,609 [INFO] app.startup: FAIL Server is not available
+2026-01-10 11:23:08,609 [INFO] app.startup: ==================================================
+2026-01-10 11:23:08,609 [INFO] app.startup: APPLICATION INITIALIZATION COMPLETED
+2026-01-10 11:23:08,610 [INFO] app.startup: ==================================================
+2026-01-10 11:23:08,623 [INFO] __main__: Creating login window...
+2026-01-10 11:23:08,626 [INFO] app.gui.login_window: Setting up login UI...
+2026-01-10 11:23:09,037 [INFO] __main__: Login window created successfully
+2026-01-10 11:23:12,050 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 11:23:16,057 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 11:23:16,950 [INFO] app.db.postgrey_handler: All tables initialized successfully
+2026-01-10 11:23:16,950 [INFO] app.auth.login_manager: Database initialized successfully
+2026-01-10 11:23:17,697 [INFO] app.auth.login_manager: Local login successful for legenditsolution@gmail.com
+2026-01-10 11:23:19,727 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 11:23:21,773 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 11:23:22,369 [INFO] app.sync.sync_manager: Auto-sync stopped
+2026-01-10 11:34:47,299 [INFO] __main__: Starting application initialization...
+2026-01-10 11:34:47,300 [INFO] app.startup: ==================================================
+2026-01-10 11:34:47,300 [INFO] app.startup: APPLICATION STARTUP INITIALIZATION
+2026-01-10 11:34:47,300 [INFO] app.startup: ==================================================
+2026-01-10 11:34:47,300 [INFO] app.startup: Step 1: Initializing database tables...
+2026-01-10 11:34:47,489 [INFO] app.db.postgrey_handler: All tables initialized successfully
+2026-01-10 11:34:47,490 [INFO] app.startup: OK Database tables initialized
+2026-01-10 11:34:47,490 [INFO] app.startup: Step 2: Checking local users...
+2026-01-10 11:34:47,494 [INFO] app.startup: OK Local users found
+2026-01-10 11:34:47,494 [INFO] app.startup: Step 3: Checking server availability...
+2026-01-10 11:34:49,562 [INFO] app.startup: FAIL Server is not available
+2026-01-10 11:34:49,563 [INFO] app.startup: ==================================================
+2026-01-10 11:34:49,564 [INFO] app.startup: APPLICATION INITIALIZATION COMPLETED
+2026-01-10 11:34:49,565 [INFO] app.startup: ==================================================
+2026-01-10 11:34:49,588 [INFO] __main__: Creating login window...
+2026-01-10 11:34:49,591 [INFO] app.gui.login_window: Setting up login UI...
+2026-01-10 11:34:50,014 [INFO] __main__: Login window created successfully
+2026-01-10 11:34:53,041 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 11:34:57,028 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 11:34:59,649 [INFO] app.db.postgrey_handler: All tables initialized successfully
+2026-01-10 11:34:59,650 [INFO] app.auth.login_manager: Database initialized successfully
+2026-01-10 11:35:00,413 [INFO] app.auth.login_manager: Local login successful for legenditsolution@gmail.com
+2026-01-10 11:35:02,446 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 11:35:04,478 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 11:35:07,001 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 11:35:07,007 [INFO] app.sync.sync_manager: Auto-sync stopped
+2026-01-10 11:36:12,804 [INFO] __main__: Starting application initialization...
+2026-01-10 11:36:12,805 [INFO] app.startup: ==================================================
+2026-01-10 11:36:12,805 [INFO] app.startup: APPLICATION STARTUP INITIALIZATION
+2026-01-10 11:36:12,805 [INFO] app.startup: ==================================================
+2026-01-10 11:36:12,806 [INFO] app.startup: Step 1: Initializing database tables...
+2026-01-10 11:36:12,869 [INFO] app.db.postgrey_handler: All tables initialized successfully
+2026-01-10 11:36:12,869 [INFO] app.startup: OK Database tables initialized
+2026-01-10 11:36:12,869 [INFO] app.startup: Step 2: Checking local users...
+2026-01-10 11:36:12,873 [INFO] app.startup: OK Local users found
+2026-01-10 11:36:12,873 [INFO] app.startup: Step 3: Checking server availability...
+2026-01-10 11:36:14,925 [INFO] app.startup: FAIL Server is not available
+2026-01-10 11:36:14,926 [INFO] app.startup: ==================================================
+2026-01-10 11:36:14,927 [INFO] app.startup: APPLICATION INITIALIZATION COMPLETED
+2026-01-10 11:36:14,927 [INFO] app.startup: ==================================================
+2026-01-10 11:36:14,957 [INFO] __main__: Creating login window...
+2026-01-10 11:36:14,963 [INFO] app.gui.login_window: Setting up login UI...
+2026-01-10 11:36:15,404 [INFO] __main__: Login window created successfully
+2026-01-10 11:36:18,411 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 11:36:19,929 [INFO] app.db.postgrey_handler: All tables initialized successfully
+2026-01-10 11:36:19,930 [INFO] app.auth.login_manager: Database initialized successfully
+2026-01-10 11:36:20,697 [INFO] app.auth.login_manager: Local login successful for legenditsolution@gmail.com
+2026-01-10 11:36:22,718 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 11:36:24,753 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 11:36:25,313 [INFO] app.sync.sync_manager: Auto-sync stopped
+2026-01-10 11:38:16,130 [INFO] __main__: Starting application initialization...
+2026-01-10 11:38:16,131 [INFO] app.startup: ==================================================
+2026-01-10 11:38:16,131 [INFO] app.startup: APPLICATION STARTUP INITIALIZATION
+2026-01-10 11:38:16,131 [INFO] app.startup: ==================================================
+2026-01-10 11:38:16,132 [INFO] app.startup: Step 1: Initializing database tables...
+2026-01-10 11:38:16,190 [INFO] app.db.postgrey_handler: All tables initialized successfully
+2026-01-10 11:38:16,190 [INFO] app.startup: OK Database tables initialized
+2026-01-10 11:38:16,190 [INFO] app.startup: Step 2: Checking local users...
+2026-01-10 11:38:16,193 [INFO] app.startup: OK Local users found
+2026-01-10 11:38:16,194 [INFO] app.startup: Step 3: Checking server availability...
+2026-01-10 11:38:18,245 [INFO] app.startup: FAIL Server is not available
+2026-01-10 11:38:18,245 [INFO] app.startup: ==================================================
+2026-01-10 11:38:18,246 [INFO] app.startup: APPLICATION INITIALIZATION COMPLETED
+2026-01-10 11:38:18,247 [INFO] app.startup: ==================================================
+2026-01-10 11:38:18,272 [INFO] __main__: Creating login window...
+2026-01-10 11:38:18,276 [INFO] app.gui.login_window: Setting up login UI...
+2026-01-10 11:38:18,736 [INFO] __main__: Login window created successfully
+2026-01-10 11:38:21,786 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 11:38:23,158 [INFO] app.db.postgrey_handler: All tables initialized successfully
+2026-01-10 11:38:23,159 [INFO] app.auth.login_manager: Database initialized successfully
+2026-01-10 11:38:23,918 [INFO] app.auth.login_manager: Local login successful for legenditsolution@gmail.com
+2026-01-10 11:38:25,943 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 11:38:27,986 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 11:38:28,528 [INFO] app.sync.sync_manager: Auto-sync stopped
+2026-01-10 11:39:54,836 [INFO] __main__: Starting application initialization...
+2026-01-10 11:39:54,837 [INFO] app.startup: ==================================================
+2026-01-10 11:39:54,837 [INFO] app.startup: APPLICATION STARTUP INITIALIZATION
+2026-01-10 11:39:54,837 [INFO] app.startup: ==================================================
+2026-01-10 11:39:54,837 [INFO] app.startup: Step 1: Initializing database tables...
+2026-01-10 11:39:54,929 [INFO] app.db.postgrey_handler: All tables initialized successfully
+2026-01-10 11:39:54,929 [INFO] app.startup: OK Database tables initialized
+2026-01-10 11:39:54,930 [INFO] app.startup: Step 2: Checking local users...
+2026-01-10 11:39:54,933 [INFO] app.startup: OK Local users found
+2026-01-10 11:39:54,934 [INFO] app.startup: Step 3: Checking server availability...
+2026-01-10 11:39:56,956 [INFO] app.startup: FAIL Server is not available
+2026-01-10 11:39:56,958 [INFO] app.startup: ==================================================
+2026-01-10 11:39:56,958 [INFO] app.startup: APPLICATION INITIALIZATION COMPLETED
+2026-01-10 11:39:56,959 [INFO] app.startup: ==================================================
+2026-01-10 11:39:56,975 [INFO] __main__: Creating login window...
+2026-01-10 11:39:56,980 [INFO] app.gui.login_window: Setting up login UI...
+2026-01-10 11:39:57,371 [INFO] __main__: Login window created successfully
+2026-01-10 11:40:00,381 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 11:40:01,517 [INFO] app.db.postgrey_handler: All tables initialized successfully
+2026-01-10 11:40:01,518 [INFO] app.auth.login_manager: Database initialized successfully
+2026-01-10 11:40:02,227 [INFO] app.auth.login_manager: Local login successful for legenditsolution@gmail.com
+2026-01-10 11:40:04,250 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 11:40:06,281 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 11:40:06,796 [INFO] app.sync.sync_manager: Auto-sync stopped
+2026-01-10 11:42:36,236 [INFO] __main__: Starting application initialization...
+2026-01-10 11:42:36,238 [INFO] app.startup: ==================================================
+2026-01-10 11:42:36,238 [INFO] app.startup: APPLICATION STARTUP INITIALIZATION
+2026-01-10 11:42:36,238 [INFO] app.startup: ==================================================
+2026-01-10 11:42:36,239 [INFO] app.startup: Step 1: Initializing database tables...
+2026-01-10 11:42:36,292 [INFO] app.db.postgrey_handler: All tables initialized successfully
+2026-01-10 11:42:36,292 [INFO] app.startup: OK Database tables initialized
+2026-01-10 11:42:36,292 [INFO] app.startup: Step 2: Checking local users...
+2026-01-10 11:42:36,295 [INFO] app.startup: OK Local users found
+2026-01-10 11:42:36,295 [INFO] app.startup: Step 3: Checking server availability...
+2026-01-10 11:42:38,323 [INFO] app.startup: FAIL Server is not available
+2026-01-10 11:42:38,324 [INFO] app.startup: ==================================================
+2026-01-10 11:42:38,324 [INFO] app.startup: APPLICATION INITIALIZATION COMPLETED
+2026-01-10 11:42:38,324 [INFO] app.startup: ==================================================
+2026-01-10 11:42:38,334 [INFO] __main__: Creating login window...
+2026-01-10 11:42:38,340 [INFO] app.gui.login_window: Setting up login UI...
+2026-01-10 11:42:38,956 [INFO] __main__: Login window created successfully
+2026-01-10 11:42:42,013 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 11:42:43,551 [INFO] app.db.postgrey_handler: All tables initialized successfully
+2026-01-10 11:42:43,551 [INFO] app.auth.login_manager: Database initialized successfully
+2026-01-10 11:42:44,282 [INFO] app.auth.login_manager: Local login successful for legenditsolution@gmail.com
+2026-01-10 11:42:46,323 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 11:42:48,378 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 11:42:48,914 [INFO] app.sync.sync_manager: Auto-sync stopped
+2026-01-10 11:44:15,741 [INFO] __main__: Starting application initialization...
+2026-01-10 11:44:15,743 [INFO] app.startup: ==================================================
+2026-01-10 11:44:15,744 [INFO] app.startup: APPLICATION STARTUP INITIALIZATION
+2026-01-10 11:44:15,745 [INFO] app.startup: ==================================================
+2026-01-10 11:44:15,746 [INFO] app.startup: Step 1: Initializing database tables...
+2026-01-10 11:44:15,833 [INFO] app.db.postgrey_handler: All tables initialized successfully
+2026-01-10 11:44:15,833 [INFO] app.startup: OK Database tables initialized
+2026-01-10 11:44:15,833 [INFO] app.startup: Step 2: Checking local users...
+2026-01-10 11:44:15,836 [INFO] app.startup: OK Local users found
+2026-01-10 11:44:15,836 [INFO] app.startup: Step 3: Checking server availability...
+2026-01-10 11:44:17,883 [INFO] app.startup: FAIL Server is not available
+2026-01-10 11:44:17,884 [INFO] app.startup: ==================================================
+2026-01-10 11:44:17,885 [INFO] app.startup: APPLICATION INITIALIZATION COMPLETED
+2026-01-10 11:44:17,885 [INFO] app.startup: ==================================================
+2026-01-10 11:44:17,910 [INFO] __main__: Creating login window...
+2026-01-10 11:44:17,918 [INFO] app.gui.login_window: Setting up login UI...
+2026-01-10 11:44:18,320 [INFO] __main__: Login window created successfully
+2026-01-10 11:44:21,350 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 11:44:22,663 [INFO] app.db.postgrey_handler: All tables initialized successfully
+2026-01-10 11:44:22,664 [INFO] app.auth.login_manager: Database initialized successfully
+2026-01-10 11:44:23,440 [INFO] app.auth.login_manager: Local login successful for legenditsolution@gmail.com
+2026-01-10 11:44:25,494 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 11:44:27,538 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 11:44:30,340 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 11:44:35,333 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 11:44:40,331 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 11:44:45,346 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 11:44:50,353 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 11:44:55,355 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 11:45:00,322 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 11:45:05,363 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 11:45:05,418 [INFO] app.sync.sync_manager: Auto-sync stopped
+2026-01-10 11:45:11,538 [INFO] __main__: Starting application initialization...
+2026-01-10 11:45:11,538 [INFO] app.startup: ==================================================
+2026-01-10 11:45:11,538 [INFO] app.startup: APPLICATION STARTUP INITIALIZATION
+2026-01-10 11:45:11,539 [INFO] app.startup: ==================================================
+2026-01-10 11:45:11,539 [INFO] app.startup: Step 1: Initializing database tables...
+2026-01-10 11:45:11,587 [INFO] app.db.postgrey_handler: All tables initialized successfully
+2026-01-10 11:45:11,587 [INFO] app.startup: OK Database tables initialized
+2026-01-10 11:45:11,587 [INFO] app.startup: Step 2: Checking local users...
+2026-01-10 11:45:11,593 [INFO] app.startup: OK Local users found
+2026-01-10 11:45:11,593 [INFO] app.startup: Step 3: Checking server availability...
+2026-01-10 11:45:13,644 [INFO] app.startup: FAIL Server is not available
+2026-01-10 11:45:13,644 [INFO] app.startup: ==================================================
+2026-01-10 11:45:13,645 [INFO] app.startup: APPLICATION INITIALIZATION COMPLETED
+2026-01-10 11:45:13,645 [INFO] app.startup: ==================================================
+2026-01-10 11:45:13,666 [INFO] __main__: Creating login window...
+2026-01-10 11:45:13,670 [INFO] app.gui.login_window: Setting up login UI...
+2026-01-10 11:45:14,092 [INFO] __main__: Login window created successfully
+2026-01-10 11:45:17,098 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 11:45:21,108 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 11:45:21,307 [INFO] app.db.postgrey_handler: All tables initialized successfully
+2026-01-10 11:45:21,308 [INFO] app.auth.login_manager: Database initialized successfully
+2026-01-10 11:45:22,039 [INFO] app.auth.login_manager: Local login successful for legenditsolution@gmail.com
+2026-01-10 11:45:24,080 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 11:45:26,132 [ERROR] app.sync.sync_manager: Server status check failed: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2026-01-10 11:45:26,680 [INFO] app.sync.sync_manager: Auto-sync stopped

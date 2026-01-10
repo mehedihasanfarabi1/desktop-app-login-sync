@@ -17,7 +17,7 @@ class DashboardWindow(FramelessWindow):
         self.current_page = "dashboard"
         
         # Window setup
-        self.setWindowTitle(f"ColdStore Desktop - Dashboard")
+        self.setWindowTitle(f"Desktop Application - Legend IT")
         self.setup_responsive_window()
         self.center_on_screen()
         
@@ -37,7 +37,8 @@ class DashboardWindow(FramelessWindow):
         
         # Load initial page
         self.load_page("dashboard")
-        self.load_styles()
+        # self.load_styles()
+        # load_widget_styles(self)
         
     def setup_network_status(self):
         """Setup network status indicator in title bar"""
@@ -138,25 +139,6 @@ class DashboardWindow(FramelessWindow):
         # Add to content layout
         self.content_layout.addWidget(main_widget)
         
-        # Apply dashboard styles
-        self.load_styles()
-        
-    def load_styles(self):
-        """Load styles from QSS file"""
-        try:
-            with open("app/styles/main.qss", "r") as f:
-                self.setStyleSheet(f.read())
-        except:
-            # Fallback to embedded styles
-            self.set_dashboard_styles()
-    
-    def set_dashboard_styles(self):
-        """Fallback styles if QSS file not found"""
-        # You can keep your existing styles here as backup
-        style = """
-            /* Your existing styles */
-        """
-        self.setStyleSheet(self.styleSheet() + style)
         
     def on_menu_click(self, menu_name):
         """Handle menu click from sidebar"""

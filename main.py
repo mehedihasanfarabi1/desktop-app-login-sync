@@ -10,7 +10,7 @@ from app.config import LOGGING_CONFIG
 from app.startup import startup_manager
 import warnings
 from setup_local_db import create_database_if_not_exists
-
+from app.styles import load_widget_styles,load_app_styles
 create_database_if_not_exists()
 
 # Suppress warnings
@@ -30,18 +30,6 @@ def setup_logging():
             sys.stdout = codecs.getwriter("utf-8")(sys.stdout.buffer, errors="replace")
         if sys.stderr and hasattr(sys.stderr, "buffer"):
             sys.stderr = codecs.getwriter("utf-8")(sys.stderr.buffer, errors="replace")
-
-# def setup_logging():
-#     """Setup logging configuration"""
-#     logging.config.dictConfig(LOGGING_CONFIG)
-#     # Reduce PySide6 logging
-#     logging.getLogger("PySide6").setLevel(logging.WARNING)
-    
-#     # Fix Windows console encoding
-#     if sys.platform == "win32":
-#         import codecs
-#         sys.stdout = codecs.getwriter("utf-8")(sys.stdout.buffer, errors='replace')
-#         sys.stderr = codecs.getwriter("utf-8")(sys.stderr.buffer, errors='replace')
 
 def create_splash_screen():
     """Create and show splash screen"""
@@ -84,7 +72,8 @@ def main():
     
     # Create application
     app = QApplication(sys.argv)
-    
+    # app.setStyle("Fusion")
+    load_app_styles()
     # Set application name
     app.setApplicationName("Desktop Application")
     app.setOrganizationName("Desktop")
@@ -94,7 +83,6 @@ def main():
     app.setFont(font)
     
     # Set application style
-    app.setStyle("Fusion")
     
     # Create and show splash screen
     splash = create_splash_screen()

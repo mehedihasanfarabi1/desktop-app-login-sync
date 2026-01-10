@@ -20,13 +20,13 @@ class Topbar(QWidget):
         title_layout.setContentsMargins(0, 0, 0, 0)
         title_layout.setSpacing(2)
         
-        self.breadcrumb = QLabel("Dashboard / Overview")
-        self.breadcrumb.setObjectName("breadcrumb")
+        # self.breadcrumb = QLabel("Dashboard / Overview")
+        # self.breadcrumb.setObjectName("breadcrumb")
         
         self.page_title = QLabel("Dashboard Overview")
         self.page_title.setObjectName("pageTitle")
         
-        title_layout.addWidget(self.breadcrumb)
+        # title_layout.addWidget(self.breadcrumb)
         title_layout.addWidget(self.page_title)
         
         # Search and actions container
@@ -76,6 +76,6 @@ class Topbar(QWidget):
         """Update page title dynamically"""
         self.page_title.setText(title)
         
-    def update_breadcrumb(self, breadcrumb):
-        """Update breadcrumb dynamically"""
-        self.breadcrumb.setText(breadcrumb)
+    # def update_breadcrumb(self, breadcrumb):
+    #     """Update breadcrumb dynamically"""
+    #     self.breadcrumb.setText(breadcrumb)
